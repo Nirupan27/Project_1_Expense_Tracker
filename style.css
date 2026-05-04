@@ -1,0 +1,164 @@
+
+body{
+    width: 100vw;
+    height:100vw;
+    background-color:antiquewhite;
+    display: flex;
+
+}
+
+.container{
+    width: 1000px;
+    height: 750px;
+    background-color:#fff;
+    display: flex;
+}
+
+.ledger{
+    background-color: rgb(76, 254, 254);
+    padding: 20px;
+    color:#000000;
+    flex: 1;
+}
+.ledger h1.header{
+    text-transform: uppercase;
+    color:rgb(241, 6, 96);
+}
+
+.ledger h1,
+.ledger h2,
+.ledger h3{ 
+    font-weight: 600;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.inc-exp-container{
+    display: flex;
+    padding:  5px;
+    gap: 15px;
+}
+
+.inc-exp-container div{
+    text-align: center;
+    text-transform: uppercase;
+    padding: 25px;
+    font-size: 20px;
+    flex: 1;  
+}
+
+.inc-exp-container div.inc{
+    border: 3px solid green;
+    color: green;
+}
+
+.inc-exp-container div.exp{
+    border: 3px solid red;
+    color: red;
+}
+
+#form{
+    padding: 5px;
+    margin-top: 20px;
+}
+.form-control{
+    margin-top: 10px;
+}
+
+label{
+    display: inline-block;
+    margin: 10px ;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+input[type = "text"],
+input[type = "num"] {
+    border: 2px solid #410303;
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.button{
+    background-color:rgb(0, 136, 255);
+    color:#350101;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 05px;
+    font-size: 18px;
+    font-weight: 600;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+
+.transaction{
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+
+.transaction h2{
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f1f1f1;
+    margin-bottom: 5px;   
+}
+
+.trans{
+    list-style-type: none;
+
+}
+
+.trans li{
+    background-color: #8feeff;
+    color: #333;
+    box-shadow:#000000 1px 2px 2px 0px;
+    padding: 10px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    font-weight:600;
+    cursor: pointer;
+}
+
+.trans li.inc{
+    border: 5px solid green;
+}
+
+.trans li.exp{
+    border-top: 5px solid rgb(255, 0, 0);
+    border-right: 5px solid rgb(255, 0, 0);
+    border-left: 5px solid rgb(255, 0, 0);
+}
+ 
+.button-del{
+
+}
+
+.trans li:hover .button-del {
+    opacity: 1;
+} 
+
+::-webkit-scrollbar{
+    width: 5px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: #ff4e4e;
+    border-radius: 8px;
+}
+
